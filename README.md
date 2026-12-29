@@ -38,7 +38,7 @@ All examples are built around the same **streaming-platform project** as the res
 | # | Folder | Video topic | What you'll learn | Status |
 |:-:|---|---|---|:-:|
 | 1 | `Part_14_1_File_Stream_Operations` | **Telling Java where your files live** | `File`, `Path`, absolute and relative paths, symbolic links, `Path.of`, `toFile` and `toPath` | ✅ |
-| 2 | `Part_14_2_File_Stream_Operations` | **Exploring and organizing your files** | `Files`, `resolve`, `relativize`, `normalize`, creating, copying, moving, deleting and comparing files | 🔜 |
+| 2 | `Part_14_2_File_Stream_Operations` | **Exploring and organizing your files** | `Files`, `resolve`, `relativize`, `normalize`, creating, copying, moving, deleting and comparing files | ✅ |
 | 3 | `Part_14_3_File_Stream_Operations` | **How data flows in and out of Java** | Bytes or characters, input or output, charsets, low-level and high-level streams, wrapping | 🔜 |
 | 4 | `Part_14_4_File_Stream_Operations` | **Getting text in and out of a file** | `BufferedReader`, `FileWriter`, append, `flush`, `PrintWriter`, `Files.lines` vs `readAllLines` | 🔜 |
 | 5 | `Part_14_5_File_Stream_Operations` | **Saving whole objects to a file** | `Serializable`, `ObjectOutputStream`, `ObjectInputStream`, `transient`, `serialVersionUID` | 🔜 |
