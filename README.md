@@ -41,7 +41,7 @@ All examples are built around the same **streaming-platform project** as the res
 | 2 | `Part_14_2_File_Stream_Operations` | **Exploring and organizing your files** | `Files`, `resolve`, `relativize`, `normalize`, creating, copying, moving, deleting and comparing files | ✅ |
 | 3 | `Part_14_3_File_Stream_Operations` | **How data flows in and out of Java** | Bytes or characters, input or output, charsets, low-level and high-level streams, wrapping | ✅ |
 | 4 | `Part_14_4_File_Stream_Operations` | **Getting text in and out of a file** | `BufferedReader`, `FileWriter`, append, `flush`, `PrintWriter`, `Files.lines` vs `readAllLines` | ✅ |
-| 5 | `Part_14_5_File_Stream_Operations` | **Saving whole objects to a file** | `Serializable`, `ObjectOutputStream`, `ObjectInputStream`, `transient`, `serialVersionUID` | 🔜 |
+| 5 | `Part_14_5_File_Stream_Operations` | **Saving whole objects to a file** | `Serializable`, `ObjectOutputStream`, `ObjectInputStream`, `transient`, `serialVersionUID` | ✅ |
 | 6 | `Part_14_6_File_Stream_Operations` | **Talking with the person at the keyboard** | `System.in`, `System.out`, `System.err`, `Console`, `readPassword` | 🔜 |
 | 7 | `Part_14_7_File_Stream_Operations` | **Rewind, inspect and search your files** | `mark`, `reset`, `skip`, `BasicFileAttributes`, `Files.walk` and `Files.find` | 🔜 |
 | 8 | `Part_14_8_File_Stream_Operations` | **Your map of the file toolbox** | All the file classes on one map, the bridges `InputStreamReader` and `OutputStreamWriter`, `transferTo` | 🔜 |
