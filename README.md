@@ -45,7 +45,7 @@ All examples are built around the same **streaming-platform project** as the res
 | 6 | `Part_14_6_File_Stream_Operations` | **Talking with the person at the keyboard** | `System.in`, `System.out`, `System.err`, `Console`, `readPassword` | ✅ |
 | 7 | `Part_14_7_File_Stream_Operations` | **Rewind, inspect and search your files** | `mark`, `reset`, `skip`, `BasicFileAttributes`, `Files.walk` and `Files.find` | ✅ |
 | 8 | `Part_14_8_File_Stream_Operations` | **Your map of the file toolbox** | All the file classes on one map, the bridges `InputStreamReader` and `OutputStreamWriter`, `transferTo` | ✅ |
-| 9 | NO LABS (see the video) | **Chapter Review & Practice Questions** | Summary, exam essentials and OCP-style practice questions | 🔜 |
+| 9 | NO LABS (see the video) | **Chapter Review & Practice Questions** | Summary, exam essentials and OCP-style practice questions | ✅ |
 
 > ✅ Available · 🔜 Coming soon — the repo is updated as new videos are released.
 
